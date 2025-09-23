@@ -70,9 +70,6 @@ public class JavaGreat {
 
 ### Kotlin Main Function
 ```kotlin
-package com.kotlin_learning
-
-import com.example.JavaGreat
 
 fun main() {
     val javaCode = JavaGreat()
